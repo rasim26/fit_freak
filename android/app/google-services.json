@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "260886754883",
+    "project_id": "fitfreak-a5bd9",
+    "storage_bucket": "fitfreak-a5bd9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:260886754883:android:c2c5a26c0c79c9b00c06f6",
+        "android_client_info": {
+          "package_name": "com.example.fit_freak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1fb9E9eHzF2PgflCcir9TYjhNHAu70a0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
